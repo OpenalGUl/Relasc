@@ -1,0 +1,6 @@
+{
+  "name": "Relasc",
+  "description": "Relasc is the ultimate Everything AI Platform, featuring chat assistants, document summarizers, writers, voice agents, generators, and Deep Search analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
